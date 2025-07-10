@@ -2,9 +2,9 @@ public class Tablica {
 
     public static void main(String[] args) {
 
-        /*String[] names = new String[3];
+        String[] names = new String[3];
 
-        names[0] = "Bartek";
+       /* names[0] = "Bartek";
         names[1] = "Basia";
         names[2] = "Michał";
 
