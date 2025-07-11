@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// napisz program, który poprosi użytkownika o 2 liczby, a następnie wykona na nich podstawowe operacje metematyczne
 
 public class Homework5ZadanieZKalkulatorem {
     public static void main(String[] args) {
@@ -9,17 +10,15 @@ public class Homework5ZadanieZKalkulatorem {
         System.out.println("Podaj drugą liczbę");
         int secondNumber = scanner.nextInt();
 
-        int resultAddition = firstNumber + secondNumber;
-        int resultSubstraction = firstNumber - secondNumber;
-        int resultMultiplication = firstNumber * secondNumber;
-        int resultDivision = firstNumber / secondNumber;
-        int modulo = firstNumber % secondNumber;
+        KalkulatorMetody kalkulatorMetody = new KalkulatorMetody();
+
+        kalkulatorMetody.dodawanie(firstNumber,secondNumber);
+        kalkulatorMetody.odejmowanie(firstNumber,secondNumber);
+        kalkulatorMetody.mnozenie(firstNumber,secondNumber);
+        kalkulatorMetody.dzielenie(firstNumber,secondNumber);
+        kalkulatorMetody.modulo(firstNumber,secondNumber);
 
 
-        System.out.println("Wynik dodawania dla tych liczb to " + resultAddition);
-        System.out.println("Wynik mnożenia dla tych liczb to " + resultMultiplication);
-        System.out.println("Wynik odejmowania dla tych liczb to " + resultSubstraction);
-        System.out.println("Wynik dzielenia dla tych liczb to " + resultDivision);
-        System.out.println("Wynik modulo dla tych liczb to " + modulo);
+
     }
 }
