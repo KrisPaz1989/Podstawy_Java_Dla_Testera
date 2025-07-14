@@ -5,6 +5,17 @@ public class Auto {
     public int rok;
     public int przebieg;
 
+    public Auto(){
+
+    }
+
+    public Auto(String marka, String model, int rok, int przebieg){
+        System.out.println("Informacje dot. samochodu (Konstruktor)");
+        this.marka = marka;
+        this.model = model;
+        this.rok = rok;
+        this.przebieg = przebieg;
+    }
 
     public void jedz(){
         System.out.println("Jedź!");

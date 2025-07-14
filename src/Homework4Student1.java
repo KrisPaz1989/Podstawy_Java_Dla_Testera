@@ -1,3 +1,4 @@
+import javax.print.DocFlavor;
 
 // Stwórz 3 obiekty klasy student. Przypisz wartosci do pol. Stwórz tablicę i dodaj studeów do tablicy
 // Przejdz przez studentów w tablicy i wywołaj wszystkie 4 metody
@@ -5,12 +6,17 @@ public class Homework4Student1 {
 
     public static void main(String[] args) {
 
+        String uczelnia = Student.nazwaUczelni;
+        Student.infoUczelnia();
+
         Student zbigniew = new Student();
         zbigniew.imie = "Zbigniew";
         zbigniew.naziwsko = "Waligóra";
         zbigniew.email = "testmail@wp.pl";
         zbigniew.numerIndeksu = 12321;
         zbigniew.nick = "Zbyniu69";
+        String uczelniaZbigniewa = zbigniew.nazwaUczelni;
+
 
         Student john = new Student();
         john.imie = "John";
