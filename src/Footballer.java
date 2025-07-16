@@ -8,6 +8,10 @@ public class Footballer extends Person {
 
     }
 
+    public void eat(){
+        System.out.println("I like healthy food");
+    }
+
     public void playFootball() {
         walk();
         eat();

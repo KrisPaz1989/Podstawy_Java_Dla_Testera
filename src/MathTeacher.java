@@ -7,6 +7,11 @@ public class MathTeacher extends Person {
         this.school = school;
     }
 
+    public void walk(){
+        super.walk();
+        System.out.println("I walk vey fast!");
+    }
+
     public void teachMath () {
         walk();
         eat();
